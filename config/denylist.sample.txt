@@ -1,0 +1,5 @@
+# placeholder only. this is not my real list.
+# one domain per line, then add them in the nextdns denylist page.
+ads.example.com
+tracker.example.com
+telemetry.example.com

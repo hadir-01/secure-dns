@@ -1,0 +1,9 @@
+# sample for /etc/systemd/resolved.conf
+# replace abc123 with your own nextdns id
+# the device name part is optional, it only shows in the nextdns logs
+[Resolve]
+DNS=45.90.28.0#my-pc-abc123.dns.nextdns.io
+DNS=2a07:a8c0::#my-pc-abc123.dns.nextdns.io
+DNS=45.90.30.0#my-pc-abc123.dns.nextdns.io
+DNS=2a07:a8c1::#my-pc-abc123.dns.nextdns.io
+DNSOverTLS=yes
